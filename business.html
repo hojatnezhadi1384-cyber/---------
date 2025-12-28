@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>نقاش ساختمان | AI برای اصناف</title>
+    <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .problem-list,
+        .solution-list {
+            list-style: none;
+            padding: 0;
+            margin: 2rem 0;
+        }
+
+        .problem-list li,
+        .solution-list li {
+            padding: 1rem;
+            padding-right: 3rem;
+            position: relative;
+            color: var(--text-secondary);
+            line-height: 1.8;
+            margin-bottom: 0.75rem;
+            background: var(--bg-card);
+            border-radius: 12px;
+            border: 1px solid var(--border);
+            transition: var(--transition);
+        }
+
+        .problem-list li:hover,
+        .solution-list li:hover {
+            border-color: var(--primary);
+            transform: translateX(-5px);
+        }
+
+        .problem-list li::before {
+            content: '❌';
+            position: absolute;
+            right: 1rem;
+            font-size: 1.2rem;
+        }
+
+        .solution-list li::before {
+            content: '✅';
+            position: absolute;
+            right: 1rem;
+            font-size: 1.2rem;
+        }
+
+        .presentation-box {
+            background: var(--gradient-primary);
+            padding: 3rem;
+            border-radius: 24px;
+            text-align: center;
+            margin: 4rem 0;
+        }
+
+        .presentation-box h3 {
+            color: white;
+            font-size: 1.75rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+        }
+
+        .presentation-box p {
+            color: rgba(255, 255, 255, 0.9);
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <a href="category.html" class="logo">
+                    <span class="logo-icon">🎨</span>
+                    <span class="logo-text">بازگشت به خدمات فنی</span>
+                </a>
+                <div class="nav-links">
+                    <a href="category.html" class="nav-link">مشاغل مشابه</a>
+                    <a href="categories.html" class="nav-link">همه اصناف</a>
+                    <a href="categories.html#contact" class="nav-link nav-link-cta">مشاوره</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero" style="min-height: 50vh;">
+        <div class="hero-bg"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge-dot"></span>
+                    <span>The AI-Augmented Painter</span>
+                </div>
+
+                <h1 class="hero-title" style="font-size: clamp(2rem, 5vw, 3.5rem);">
+                    🎨 AI چطور یک نقاش ساختمان رو
+                    <span class="gradient-text">حرفه‌ای‌تر</span> می‌کنه؟
+                </h1>
+
+                <p class="hero-subtitle">
+                    از قیمت‌گذاری دقیق تا جذب مشتری محلی و مدیریت پروژه
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Content -->
+    <section class="py-24">
+        <div class="container" style="max-w: 900px;">
+
+            <!-- Intro -->
+            <div
+                style="background: var(--bg-card); padding: 2rem; border-radius: 20px; border: 1px solid var(--border); margin-bottom: 3rem;">
+                <p style="font-size: 1.15rem; line-height: 1.8; color: var(--text-secondary);">
+                    شاید فکر کنید که نقاشی کاری فنی و دستیه و AI نمی‌تونه کمک کنه.
+                    اما واقعیت اینه که بخش زیادی از کار یه نقاش، <strong style="color: var(--text-primary);">مدیریت،
+                        قیمت‌گذاری و ارتباط با مشتری</strong>ه —
+                    و دقیقاً همینجاست که AI می‌تونه شما رو از رقبا جلو بندازه.
+                </p>
+            </div>
+
+            <!-- Problems -->
+            <h2 style="font-size: 2rem; font-weight: 700; margin-bottom: 1.5rem; color: var(--text-primary);">
+                ⚠️ مشکلات رایج یک نقاش
+            </h2>
+
+            <ul class="problem-list">
+                <li>
+                    <strong>برآورد اشتباه قیمت:</strong> حدس زدن متراژ و مواد منجر به ضرر یا از دست دادن مشتری می‌شه
+                </li>
+                <li>
+                    <strong>وابستگی به معرفی دهان‌به‌دهان:</strong> فقط از طریق آشنا مشتری می‌آد، مشتری جدید کمه
+                </li>
+                <li>
+                    <strong>مدیریت همزمان چند پروژه:</strong> یادداشت‌های گم‌شده، فراموشی قرارها، تداخل کارها
+                </li>
+                <li>
+                    <strong>رقابت با قیمت‌های پایین:</strong> نقاش‌های دیگه ارزون‌تر قیمت می‌دن، مشتری رو می‌برن
+                </li>
+                <li>
+                    <strong>نمایش نمونه کار:</strong> سخته مشتری رو قانع کنی که رنگ چطور می‌شه
+                </li>
+            </ul>
+
+            <!-- Solutions -->
+            <h2
+                style="font-size: 2rem; font-weight: 700; margin-bottom: 1.5rem; margin-top: 4rem; color: var(--text-primary);">
+                💡 راه‌حل‌های AI برای نقاش
+            </h2>
+
+            <ul class="solution-list">
+                <li>
+                    <strong>محاسبه هوشمند متراژ و هزینه:</strong>
+                    با یک عکس از دیوار، AI متراژ رو حساب می‌کنه و دقیقاً می‌گه چقدر رنگ و مواد لازمه + قیمت نهایی
+                </li>
+                <li>
+                    <strong>چت‌بات پاسخ‌گوی مشتری:</strong>
+                    مشتری‌ها شب و روز به چت‌بات پیام می‌دن، سوال می‌پرسن و شما وقتی بیکارید جواب می‌دید
+                </li>
+                <li>
+                    <strong>نمونه‌سازی رنگ و دکور با AI:</strong>
+                    عکس دیوار مشتری رو می‌گیرید، AI رنگ‌های مختلف رو روش امتحان می‌کنه، مشتری می‌بینه چطور می‌شه
+                </li>
+                <li>
+                    <strong>تقویم هوشمند پروژه:</strong>
+                    هر پروژه ثبت می‌شه، یادآوری می‌گیرید، تداخل زمانی نمی‌شه
+                </li>
+                <li>
+                    <strong>بازاریابی محلی:</strong>
+                    AI بهترین زمان و روش برای تبلیغ محلی رو پیشنهاد می‌ده (گوگل، اینستاگرام، بله)
+                </li>
+                <li>
+                    <strong>مدیریت مشتریان قدیمی:</strong>
+                    سیستم یادآوری می‌کنه که دوباره با مشتری‌های قبلی تماس بگیرید (برای رنگ کاری دوباره بعد ۲-۳ سال)
+                </li>
+            </ul>
+
+            <!-- Presentation Box -->
+            <div class="presentation-box">
+                <h3>می‌خواید ببینید دقیقاً چطور کار می‌کنه؟</h3>
+                <p>
+                    ما یک پرزنتیشن کامل آماده کردیم که با مثال‌های واقعی نشون می‌ده
+                    یک نقاش چطور با AI کارش رو ۳ برابر می‌کنه
+                </p>
+                <a href="#contact" class="btn btn-primary"
+                    style="background: white; color: var(--primary); font-size: 1.1rem; padding: 1rem 2.5rem;">
+                    <span>مشاهده پرزنت کامل</span>
+                    <svg class="btn-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M7 10L13 10M13 10L10 7M13 10L10 13" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </a>
+            </div>
+
+            <!-- Real Example -->
+            <div
+                style="background: var(--bg-card); padding: 2.5rem; border-radius: 20px; border: 1px solid var(--border); margin-top: 3rem;">
+                <h3 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; color: var(--text-primary);">
+                    📊 مثال واقعی
+                </h3>
+                <p style="color: var(--text-secondary); line-height: 1.8; margin-bottom: 1rem;">
+                    <strong style="color: var(--text-primary);">آقای رضایی، نقاش ساختمان در کرج:</strong>
+                </p>
+                <ul style="list-style: none; padding: 0;">
+                    <li style="padding: 0.5rem 0; color: var(--text-secondary);">
+                        ✅ قبل از AI: روزی ۲-۳ تماس، ماهی ۴-۵ پروژه
+                    </li>
+                    <li style="padding: 0.5rem 0; color: var(--text-secondary);">
+                        ✅ بعد از AI: روزی ۱۰+ درخواست، ماهی ۱۲-۱۵ پروژه
+                    </li>
+                    <li style="padding: 0.5rem 0; color: var(--text-secondary);">
+                        ✅ افزایش ۳۰۰٪ درآمد در ۶ ماه
+                    </li>
+                </ul>
+            </div>
+
+            <!-- CTA -->
+            <div style="text-align: center; margin-top: 4rem;">
+                <a href="categories.html#contact" class="btn btn-primary"
+                    style="font-size: 1.2rem; padding: 1.25rem 3rem;">
+                    <span>مشاوره رایگان برای صنف من</span>
+                    <svg class="btn-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M7 10L13 10M13 10L10 7M13 10L10 13" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; ۱۴۰۳ تمام حقوق محفوظ است. |
+                    <a href="category.html" style="color: var(--primary);">مشاغل مشابه</a> |
+                    <a href="categories.html" style="color: var(--primary);">همه اصناف</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

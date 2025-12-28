@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI برای شرکت خدماتی | مدیریت هوشمند درخواست</title>
+    <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet">
+    <link rel="stylesheet" href="../styles.css">
+    <style>
+        .hero {
+            min-height: 60vh;
+        }
+
+        .use-case-card {
+            background: var(--bg-card);
+            padding: 2rem;
+            border-radius: 20px;
+            border: 1px solid var(--border);
+            margin-bottom: 2rem;
+            transition: var(--transition);
+        }
+
+        .use-case-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--primary);
+            box-shadow: 0 15px 50px rgba(99, 102, 241, 0.2);
+        }
+
+        .use-case-header {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .use-case-icon {
+            font-size: 3rem;
+        }
+
+        .use-case-title {
+            font-size: 1.75rem;
+            font-weight: 700;
+            color: var(--text-primary);
+        }
+
+        .use-case-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .use-case-list li {
+            padding: 0.75rem 0;
+            padding-right: 2rem;
+            position: relative;
+            color: var(--text-secondary);
+            line-height: 1.7;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .use-case-list li:last-child {
+            border-bottom: none;
+        }
+
+        .use-case-list li::before {
+            content: '→';
+            position: absolute;
+            right: 0;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 1.2rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <a href="../index.html" class="logo">
+                    <span class="logo-icon">🤖</span>
+                    <span class="logo-text">بازگشت به صفحه اصلی</span>
+                </a>
+                <div class="nav-links">
+                    <a href="#problems" class="nav-link">مشکلات</a>
+                    <a href="#solutions" class="nav-link">راه‌حل‌ها</a>
+                    <a href="../index.html#contact" class="nav-link nav-link-cta">مشاوره رایگان</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge-dot"></span>
+                    <span>راه‌حل هوش مصنوعی برای شرکت‌های خدماتی</span>
+                </div>
+
+                <h1 class="hero-title">
+                    🛠 AI برای خدمات:
+                    <span class="gradient-text">مدیریت درخواست</span> و <span class="gradient-text">زمان‌بندی
+                        هوشمند</span>
+                </h1>
+
+                <p class="hero-subtitle">
+                    ثبت خودکار درخواست، مدیریت تیم و پیگیری پروژه‌ها
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="problems" class="py-24">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">چالش‌های شرکت خدماتی</span>
+                <h2 class="section-title">مشکلات رایج این صنعت</h2>
+            </div>
+
+            <div class="problems-grid">
+                <div class="problem-card">
+                    <div class="problem-icon">📞</div>
+                    <h3 class="problem-title">مدیریت درخواست‌ها</h3>
+                    <p class="problem-desc">درخواست‌های زیاد از چند کانال، گم شدن و فراموش شدن</p>
+                </div>
+
+                <div class="problem-card">
+                    <div class="problem-icon">⏰</div>
+                    <h3 class="problem-title">زمان‌بندی تکنسین‌ها</h3>
+                    <p class="problem-desc">هماهنگی تیم، جلوگیری از تداخل و استفاده بهینه از نیرو سخته</p>
+                </div>
+
+                <div class="problem-card">
+                    <div class="problem-icon">💬</div>
+                    <h3 class="problem-title">ارتباط با مشتری</h3>
+                    <p class="problem-desc">پیگیری وضعیت درخواست، اطلاع‌رسانی به موقع نمی‌شه</p>
+                </div>
+
+                <div class="problem-card">
+                    <div class="problem-icon">📊</div>
+                    <h3 class="problem-title">گزارش‌گیری دستی</h3>
+                    <p class="problem-desc">جمع‌آوری اطلاعات کار، هزینه و درآمد زمان‌بره و غیردقیقه</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="solutions" class="py-24 bg-gray-900">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">راه‌حل‌های AI</span>
+                <h2 class="section-title">هوش مصنوعی چطور کمک می‌کنه؟</h2>
+            </div>
+
+            <div>
+                <div class="use-case-card">
+                    <div class="use-case-header">
+                        <div class="use-case-icon">📋</div>
+                        <h3 class="use-case-title">ثبت خودکار درخواست</h3>
+                    </div>
+                    <p class="capability-desc" style="margin-bottom: 1.5rem;">
+                        جمع‌آوری درخواست‌ها از همه کانال‌ها در یک جا
+                    </p>
+                    <ul class="use-case-list">
+                        <li>ثبت درخواست از تلفن، واتساپ، سایت</li>
+                        <li>دسته‌بندی خودکار نوع خدمت</li>
+                        <li>اولویت‌بندی براساس فوریت</li>
+                        <li>ثبت اطلاعات کامل مشتری</li>
+                        <li>کاهش ۶۰٪ خطای ثبت</li>
+                    </ul>
+                </div>
+
+                <div class="use-case-card">
+                    <div class="use-case-header">
+                        <div class="use-case-icon">🗓</div>
+                        <h3 class="use-case-title">زمان‌بندی هوشمند</h3>
+                    </div>
+                    <p class="capability-desc" style="margin-bottom: 1.5rem;">
+                        تخصیص بهینه کار به تیم و مدیریت زمان
+                    </p>
+                    <ul class="use-case-list">
+                        <li>پیشنهاد بهترین تکنسین براساس موقعیت</li>
+                        <li>بهینه‌سازی مسیر و زمان</li>
+                        <li>جلوگیری از تداخل زمانی</li>
+                        <li>تخمین زمان انجام کار</li>
+                        <li>افزایش ۴۵٪ بهره‌وری تیم</li>
+                    </ul>
+                </div>
+
+                <div class="use-case-card">
+                    <div class="use-case-header">
+                        <div class="use-case-icon">🤖</div>
+                        <h3 class="use-case-title">چت‌بات پشتیبانی</h3>
+                    </div>
+                    <p class="capability-desc" style="margin-bottom: 1.5rem;">
+                        پاسخگویی ۲۴ ساعته و پیگیری وضعیت
+                    </p>
+                    <ul class="use-case-list">
+                        <li>پاسخ به سوالات رایج</li>
+                        <li>اطلاع‌رسانی وضعیت درخواست</li>
+                        <li>هماهنگی زمان سرویس</li>
+                        <li>دریافت بازخورد مشتری</li>
+                        <li>کاهش ۵۰٪ تماس‌های پشتیبانی</li>
+                    </ul>
+                </div>
+
+                <div class="use-case-card">
+                    <div class="use-case-header">
+                        <div class="use-case-icon">💰</div>
+                        <h3 class="use-case-title">محاسبه خودکار هزینه</h3>
+                    </div>
+                    <p class="capability-desc" style="margin-bottom: 1.5rem;">
+                        برآورد دقیق هزینه و صدور فاکتور
+                    </p>
+                    <ul class="use-case-list">
+                        <li>محاسبه هزینه براساس نوع خدمت</li>
+                        <li>پیشنهاد قیمت رقابتی</li>
+                        <li>صدور فاکتور خودکار</li>
+                        <li>پیگیری پرداخت</li>
+                        <li>کاهش ۳۰٪ اختلاف قیمت</li>
+                    </ul>
+                </div>
+
+                <div class="use-case-card">
+                    <div class="use-case-header">
+                        <div class="use-case-icon">📊</div>
+                        <h3 class="use-case-title">گزارش‌گیری و تحلیل</h3>
+                    </div>
+                    <p class="capability-desc" style="margin-bottom: 1.5rem;">
+                        بینش کامل از عملکرد شرکت
+                    </p>
+                    <ul class="use-case-list">
+                        <li>گزارش درآمد و هزینه</li>
+                        <li>تحلیل عملکرد تیم</li>
+                        <li>شناسایی خدمات پرسود</li>
+                        <li>پیش‌بینی تقاضا</li>
+                        <li>بهبود ۴۰٪ تصمیم‌گیری</li>
+                    </ul>
+                </div>
+
+                <div class="use-case-card">
+                    <div class="use-case-header">
+                        <div class="use-case-icon">🔔</div>
+                        <h3 class="use-case-title">یادآوری و پیگیری</h3>
+                    </div>
+                    <p class="capability-desc" style="margin-bottom: 1.5rem;">
+                        اطمینان از انجام به موقع کارها
+                    </p>
+                    <ul class="use-case-list">
+                        <li>یادآوری سرویس دوره‌ای</li>
+                        <li>اطلاع‌رسانی به تکنسین</li>
+                        <li>پیگیری درخواست‌های معلق</li>
+                        <li>یادآوری تمدید قرارداد</li>
+                        <li>افزایش ۳۵٪ مشتریان دائمی</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 4rem;">
+                <a href="../index.html#contact" class="btn btn-primary"
+                    style="font-size: 1.2rem; padding: 1.25rem 3rem;">
+                    <span>مشاوره رایگان بگیرید</span>
+                    <svg class="btn-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M7 10L13 10M13 10L10 7M13 10L10 13" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; ۱۴۰۳ تمام حقوق محفوظ است. | <a href="../index.html" style="color: var(--primary);">بازگشت به
+                        صفحه اصلی</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+
+</html>

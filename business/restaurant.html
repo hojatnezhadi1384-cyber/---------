@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI برای رستوران | سفارش‌گیری هوشمند</title>
+    <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet">
+    <link rel="stylesheet" href="../styles.css">
+    <style>
+        .hero {
+            min-height: 60vh;
+        }
+
+        .use-case-card {
+            background: var(--bg-card);
+            padding: 2rem;
+            border-radius: 20px;
+            border: 1px solid var(--border);
+            margin-bottom: 2rem;
+            transition: var(--transition);
+        }
+
+        .use-case-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--primary);
+            box-shadow: 0 15px 50px rgba(99, 102, 241, 0.2);
+        }
+
+        .use-case-header {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .use-case-icon {
+            font-size: 3rem;
+        }
+
+        .use-case-title {
+            font-size: 1.75rem;
+            font-weight: 700;
+            color: var(--text-primary);
+        }
+
+        .use-case-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .use-case-list li {
+            padding: 0.75rem 0;
+            padding-right: 2rem;
+            position: relative;
+            color: var(--text-secondary);
+            line-height: 1.7;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .use-case-list li:last-child {
+            border-bottom: none;
+        }
+
+        .use-case-list li::before {
+            content: '→';
+            position: absolute;
+            right: 0;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 1.2rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <a href="../index.html" class="logo">
+                    <span class="logo-icon">🤖</span>
+                    <span class="logo-text">بازگشت به صفحه اصلی</span>
+                </a>
+                <div class="nav-links">
+                    <a href="#problems" class="nav-link">مشکلات</a>
+                    <a href="#solutions" class="nav-link">راه‌حل‌ها</a>
+                    <a href="../index.html#contact" class="nav-link nav-link-cta">مشاوره رایگان</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge-dot"></span>
+                    <span>راه‌حل هوش مصنوعی برای رستوران و کافه</span>
+                </div>
+
+                <h1 class="hero-title">
+                    🍽 AI برای رستوران:
+                    <span class="gradient-text">سفارش‌گیری خودکار</span> و <span class="gradient-text">مدیریت
+                        هوشمند</span>
+                </h1>
+
+                <p class="hero-subtitle">
+                    چت‌بات سفارش، رزرو میز و تحلیل سلیقه مشتریان
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="problems" class="py-24">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">چالش‌های رستوران</span>
+                <h2 class="section-title">مشکلات رایج این صنعت</h2>
+            </div>
+
+            <div class="problems-grid">
+                <div class="problem-card">
+                    <div class="problem-icon">📞</div>
+                    <h3 class="problem-title">سفارش تلفنی شلوغ</h3>
+                    <p class="problem-desc">ساعت شلوغی همه تماس می‌گیرن، اشتباه در ثبت سفارش</p>
+                </div>
+
+                <div class="problem-card">
+                    <div class="problem-icon">🪑</div>
+                    <h3 class="problem-title">مدیریت میز و رزرو</h3>
+                    <p class="problem-desc">رزرو میز دستی، تداخل قرارها و میزهای خالی</p>
+                </div>
+
+                <div class="problem-card">
+                    <div class="problem-icon">📋</div>
+                    <h3 class="problem-title">منوی قدیمی و نامناسب</h3>
+                    <p class="problem-desc">نمی‌دونید کدوم غذاها پرفروش‌ترن یا چی حذف کنید</p>
+                </div>
+
+                <div class="problem-card">
+                    <div class="problem-icon">💬</div>
+                    <h3 class="problem-title">نظرات پراکنده مشتری</h3>
+                    <p class="problem-desc">کامنت‌ها توی اینستاگرام، گوگل... پیگیری نمی‌شه</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="solutions" class="py-24 bg-gray-900">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">راه‌حل‌های AI</span>
+                <h2 class="section-title">هوش مصنوعی چطور کمک می‌کنه؟</h2>
+            </div>
+
+            <div>
+                <div class="use-case-card">
+                    <div class="use-case-header">
+                        <div class="use-case-icon">🤖</div>
+                        <h3 class="use-case-title">چت‌بات سفارش‌گیری</h3>
+                    </div>
+                    <p class="capability-desc" style="margin-bottom: 1.5rem;">
+                        سفارش‌گیری خودکار از طریق واتساپ، تلگرام و سایت
+                    </p>
+                    <ul class="use-case-list">
+                        <li>نمایش منو و قیمت‌ها</li>
+                        <li>ثبت سفارش بدون نیاز به تماس</li>
+                        <li>پیشنهاد غذا براساس سلیقه</li>
+                        <li>پیگیری وضعیت سفارش</li>
+                        <li>کاهش ۷۰٪ تماس‌های سفارش</li>
+                    </ul>
+                </div>
+
+                <div class="use-case-card">
+                    <div class="use-case-header">
+                        <div class="use-case-icon">🪑</div>
+                        <h3 class="use-case-title">رزرو میز هوشمند</h3>
+                    </div>
+                    <p class="capability-desc" style="margin-bottom: 1.5rem;">
+                        مدیریت خودکار رزروها و بهینه‌سازی استفاده از میزها
+                    </p>
+                    <ul class="use-case-list">
+                        <li>رزرو آنلاین ۲۴/۷</li>
+                        <li>نمایش میزهای خالی به صورت زنده</li>
+                        <li>یادآوری رزرو به مشتری</li>
+                        <li>پیشنهاد زمان‌های جایگزین</li>
+                        <li>افزایش ۴۰٪ استفاده از ظرفیت</li>
+                    </ul>
+                </div>
+
+                <div class="use-case-card">
+                    <div class="use-case-header">
+                        <div class="use-case-icon">📊</div>
+                        <h3 class="use-case-title">تحلیل منو و فروش</h3>
+                    </div>
+                    <p class="capability-desc" style="margin-bottom: 1.5rem;">
+                        بهینه‌سازی منو براساس داده‌های فروش
+                    </p>
+                    <ul class="use-case-list">
+                        <li>شناسایی پرفروش‌ترین و کم‌فروش‌ترین غذاها</li>
+                        <li>پیشنهاد قیمت‌گذاری بهینه</li>
+                        <li>تحلیل ساعات اوج و رکود</li>
+                        <li>پیش‌بینی تقاضا برای مواد اولیه</li>
+                        <li>افزایش ۳۰٪ سودآوری</li>
+                    </ul>
+                </div>
+
+                <div class="use-case-card">
+                    <div class="use-case-header">
+                        <div class="use-case-icon">🎯</div>
+                        <h3 class="use-case-title">پیشنهاد شخصی‌سازی شده</h3>
+                    </div>
+                    <p class="capability-desc" style="margin-bottom: 1.5rem;">
+                        معرفی منو براساس سلیقه و سابقه مشتری
+                    </p>
+                    <ul class="use-case-list">
+                        <li>یادگیری ترجیحات مشتری</li>
+                        <li>پیشنهاد غذا و نوشیدنی مناسب</li>
+                        <li>تخفیف‌های هدفمند</li>
+                        <li>یادآوری غذاهای محبوب</li>
+                        <li>افزایش ۴۵٪ میانگین سفارش</li>
+                    </ul>
+                </div>
+
+                <div class="use-case-card">
+                    <div class="use-case-header">
+                        <div class="use-case-icon">💬</div>
+                        <h3 class="use-case-title">مدیریت نظرات و بازخورد</h3>
+                    </div>
+                    <p class="capability-desc" style="margin-bottom: 1.5rem;">
+                        جمع‌آوری و تحلیل نظرات مشتریان
+                    </p>
+                    <ul class="use-case-list">
+                        <li>پاسخ خودکار به نظرات آنلاین</li>
+                        <li>تحلیل احساسات مشتریان</li>
+                        <li>شناسایی نقاط ضعف و قوت</li>
+                        <li>پیشنهاد بهبود سرویس</li>
+                        <li>افزایش ۵۰٪ رضایت مشتری</li>
+                    </ul>
+                </div>
+
+                <div class="use-case-card">
+                    <div class="use-case-header">
+                        <div class="use-case-icon">✍️</div>
+                        <h3 class="use-case-title">محتوای شبکه‌های اجتماعی</h3>
+                    </div>
+                    <p class="capability-desc" style="margin-bottom: 1.5rem;">
+                        تولید خودکار پست و کپشن جذاب
+                    </p>
+                    <ul class="use-case-list">
+                        <li>نوشتن کپشن برای عکس غذاها</li>
+                        <li>ایجاد پست‌های تبلیغاتی</li>
+                        <li>پیشنهاد محتوا براساس ترند</li>
+                        <li>برنامه‌ریزی انتشار محتوا</li>
+                        <li>صرفه‌جویی ۶۰٪ وقت بازاریابی</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 4rem;">
+                <a href="../index.html#contact" class="btn btn-primary"
+                    style="font-size: 1.2rem; padding: 1.25rem 3rem;">
+                    <span>مشاوره رایگان بگیرید</span>
+                    <svg class="btn-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M7 10L13 10M13 10L10 7M13 10L10 13" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; ۱۴۰۳ تمام حقوق محفوظ است. | <a href="../index.html" style="color: var(--primary);">بازگشت به
+                        صفحه اصلی</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+
+</html>

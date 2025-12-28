@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI برای فروشگاه آنلاین | افزایش ۲ برابری فروش</title>
+    <meta name="description"
+        content="چطور هوش مصنوعی می‌تونه فروش فروشگاه آنلاین شما رو ۲ برابر کنه - چت‌بات، تحلیل رفتار و بازاریابی هوشمند">
+    <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet">
+    <link rel="stylesheet" href="../styles.css">
+    <style>
+        .hero {
+            min-height: 60vh;
+        }
+
+        .use-case-card {
+            background: var(--bg-card);
+            padding: 2rem;
+            border-radius: 20px;
+            border: 1px solid var(--border);
+            margin-bottom: 2rem;
+            transition: var(--transition);
+        }
+
+        .use-case-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--primary);
+            box-shadow: 0 15px 50px rgba(99, 102, 241, 0.2);
+        }
+
+        .use-case-header {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .use-case-icon {
+            font-size: 3rem;
+        }
+
+        .use-case-title {
+            font-size: 1.75rem;
+            font-weight: 700;
+            color: var(--text-primary);
+        }
+
+        .use-case-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .use-case-list li {
+            padding: 0.75rem 0;
+            padding-right: 2rem;
+            position: relative;
+            color: var(--text-secondary);
+            line-height: 1.7;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .use-case-list li:last-child {
+            border-bottom: none;
+        }
+
+        .use-case-list li::before {
+            content: '→';
+            position: absolute;
+            right: 0;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 1.2rem;
+        }
+
+        .results-section {
+            background: var(--gradient-primary);
+            padding: 4rem 1.5rem;
+            border-radius: 30px;
+            margin: 4rem 0;
+            text-align: center;
+        }
+
+        .results-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .result-item {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            padding: 2rem;
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .result-number {
+            font-size: 3rem;
+            font-weight: 800;
+            color: white;
+            margin-bottom: 0.5rem;
+        }
+
+        .result-label {
+            color: rgba(255, 255, 255, 0.9);
+            font-size: 1.1rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <a href="../index.html" class="logo">
+                    <span class="logo-icon">🤖</span>
+                    <span class="logo-text">بازگشت به صفحه اصلی</span>
+                </a>
+                <div class="nav-links">
+                    <a href="#problems" class="nav-link">مشکلات</a>
+                    <a href="#solutions" class="nav-link">راه‌حل‌ها</a>
+                    <a href="../index.html#contact" class="nav-link nav-link-cta">مشاوره رایگان</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge-dot"></span>
+                    <span>راه‌حل هوش مصنوعی برای فروشگاه‌های آنلاین</span>
+                </div>
+
+                <h1 class="hero-title">
+                    🛒 AI چطور فروش فروشگاه آنلاین رو
+                    <span class="gradient-text">۲ برابر</span> می‌کنه؟
+                </h1>
+
+                <p class="hero-subtitle">
+                    با چت‌بات فروش، تحلیل رفتار مشتری و بازاریابی هوشمند، فروشگاه شما رو متحول کن
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problems -->
+    <section id="problems" class="py-24">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">چالش‌های فروشگاه آنلاین</span>
+                <h2 class="section-title">مشکلات رایج این صنعت</h2>
+            </div>
+
+            <div class="problems-grid">
+                <div class="problem-card">
+                    <div class="problem-icon">⏰</div>
+                    <h3 class="problem-title">پاسخ‌گویی کند به مشتری</h3>
+                    <p class="problem-desc">مشتری‌ها سوال می‌پرسن اما کسی نیست جواب بده، فروش از دست می‌ره</p>
+                </div>
+
+                <div class="problem-card">
+                    <div class="problem-icon">📝</div>
+                    <h3 class="problem-title">تولید محتوا زمان‌بر</h3>
+                    <p class="problem-desc">نوشتن توضیحات محصول، پست اینستاگرام و... وقت زیادی می‌بره</p>
+                </div>
+
+                <div class="problem-card">
+                    <div class="problem-icon">📊</div>
+                    <h3 class="problem-title">تصمیم‌گیری بدون داده</h3>
+                    <p class="problem-desc">نمی‌دونید چه محصولاتی بیشتر می‌فروشه یا مشتری‌ها چی می‌خوان</p>
+                </div>
+
+                <div class="problem-card">
+                    <div class="problem-icon">🎯</div>
+                    <h3 class="problem-title">بازاریابی ناموفق</h3>
+                    <p class="problem-desc">تبلیغات زیاد اما بازگشت سرمایه کم، مشتریان اشتباه هدف گرفته می‌شن</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solutions -->
+    <section id="solutions" class="py-24 bg-gray-900">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">راه‌حل‌های AI</span>
+                <h2 class="section-title">هوش مصنوعی چطور کمک می‌کنه؟</h2>
+                <p class="section-subtitle">
+                    راه‌کارهای عملی و قابل اجرا برای فروشگاه شما
+                </p>
+            </div>
+
+            <div>
+                <!-- Use Case 1 -->
+                <div class="use-case-card">
+                    <div class="use-case-header">
+                        <div class="use-case-icon">🤖</div>
+                        <h3 class="use-case-title">چت‌بات فروش ۲۴ ساعته</h3>
+                    </div>
+                    <p class="capability-desc" style="margin-bottom: 1.5rem;">
+                        یک دستیار هوشمند که شبانه‌روز به سوالات مشتری‌ها پاسخ می‌ده، محصول پیشنهاد می‌کنه و حتی فروش
+                        می‌کنه
+                    </p>
+                    <ul class="use-case-list">
+                        <li>پاسخ فوری به سوالات درباره محصولات (موجودی، قیمت، ویژگی‌ها)</li>
+                        <li>پیشنهاد محصولات مرتبط براساس سلیقه مشتری</li>
+                        <li>راهنمایی مشتری از انتخاب تا پرداخت</li>
+                        <li>پیگیری سفارش و اطلاع‌رسانی خودکار</li>
+                        <li>کاهش ۷۰٪ بار کاری پشتیبانی</li>
+                    </ul>
+                </div>
+
+                <!-- Use Case 2 -->
+                <div class="use-case-card">
+                    <div class="use-case-header">
+                        <div class="use-case-icon">📝</div>
+                        <h3 class="use-case-title">تولید خودکار محتوا</h3>
+                    </div>
+                    <p class="capability-desc" style="margin-bottom: 1.5rem;">
+                        AI توضیحات محصول، کپشن، پست شبکه‌های اجتماعی رو براتون می‌نویسه
+                    </p>
+                    <ul class="use-case-list">
+                        <li>نوشتن توضیحات جذاب و SEO شده برای محصولات</li>
+                        <li>تولید کپشن‌های خلاقانه برای اینستاگرام و تلگرام</li>
+                        <li>ایجاد ایمیل‌های تبلیغاتی شخصی‌سازی شده</li>
+                        <li>ترجمه محتوا به زبان‌های مختلف</li>
+                        <li>صرفه‌جویی ۸۰٪ وقت تولید محتوا</li>
+                    </ul>
+                </div>
+
+                <!-- Use Case 3 -->
+                <div class="use-case-card">
+                    <div class="use-case-header">
+                        <div class="use-case-icon">📊</div>
+                        <h3 class="use-case-title">تحلیل رفتار مشتری</h3>
+                    </div>
+                    <p class="capability-desc" style="margin-bottom: 1.5rem;">
+                        درک عمیق از اینکه مشتری‌ها چی می‌خوان و چطور خرید می‌کنن
+                    </p>
+                    <ul class="use-case-list">
+                        <li>شناسایی محصولات پرفروش و پرسود</li>
+                        <li>تشخیص دلیل رها شدن سبد خرید</li>
+                        <li>پیش‌بینی روند فروش و تقاضا</li>
+                        <li>تقسیم‌بندی مشتریان براساس رفتار</li>
+                        <li>افزایش ۴۵٪ نرخ تبدیل</li>
+                    </ul>
+                </div>
+
+                <!-- Use Case 4 -->
+                <div class="use-case-card">
+                    <div class="use-case-header">
+                        <div class="use-case-icon">🎯</div>
+                        <h3 class="use-case-title">بازاریابی هدفمند</h3>
+                    </div>
+                    <p class="capability-desc" style="margin-bottom: 1.5rem;">
+                        تبلیغات و پیشنهادهای شخصی‌سازی شده برای هر مشتری
+                    </p>
+                    <ul class="use-case-list">
+                        <li>پیشنهاد محصولات براساس سابقه خرید</li>
+                        <li>ارسال تخفیف‌های هوشمند در زمان مناسب</li>
+                        <li>یادآوری سبدهای خرید رها شده</li>
+                        <li>کمپین‌های ایمیل و SMS خودکار</li>
+                        <li>افزایش ۶۰٪ بازگشت مشتری</li>
+                    </ul>
+                </div>
+
+                <!-- Use Case 5 -->
+                <div class="use-case-card">
+                    <div class="use-case-header">
+                        <div class="use-case-icon">🔍</div>
+                        <h3 class="use-case-title">جستجوی هوشمند</h3>
+                    </div>
+                    <p class="capability-desc" style="margin-bottom: 1.5rem;">
+                        مشتری هر چی بنویسه، محصول مناسب رو پیدا کنید
+                    </p>
+                    <ul class="use-case-list">
+                        <li>درک جستجوهای طبیعی (مثلاً "یه ساعت شیک برای کادو")</li>
+                        <li>پیشنهاد محصولات مرتبط و مشابه</li>
+                        <li>تصحیح خودکار غلط‌های املایی</li>
+                        <li>فیلتر هوشمند براساس بودجه و سلیقه</li>
+                        <li>افزایش ۳۵٪ موفقیت جستجو</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results -->
+    <section class="py-24">
+        <div class="container">
+            <div class="results-section">
+                <h2 class="section-title"
+                    style="color: white; background: white; -webkit-background-clip: text; -webkit-text-fill-color: transparent;">
+                    نتایج واقعی
+                </h2>
+                <p style="color: rgba(255,255,255,0.9); font-size: 1.1rem; margin-top: 1rem;">
+                    فروشگاه‌هایی که از AI استفاده کردن، این نتایج رو گرفتن:
+                </p>
+
+                <div class="results-grid">
+                    <div class="result-item">
+                        <div class="result-number">+۱۰۰٪</div>
+                        <div class="result-label">افزایش فروش</div>
+                    </div>
+                    <div class="result-item">
+                        <div class="result-number">-۶۰٪</div>
+                        <div class="result-label">کاهش هزینه پشتیبانی</div>
+                    </div>
+                    <div class="result-item">
+                        <div class="result-number">+۴۵٪</div>
+                        <div class="result-label">بهبود نرخ تبدیل</div>
+                    </div>
+                    <div class="result-item">
+                        <div class="result-number">۲۴/۷</div>
+                        <div class="result-label">پاسخگویی</div>
+                    </div>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 4rem;">
+                <a href="../index.html#contact" class="btn btn-primary"
+                    style="font-size: 1.2rem; padding: 1.25rem 3rem;">
+                    <span>همین الان شروع کن</span>
+                    <svg class="btn-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M7 10L13 10M13 10L10 7M13 10L10 13" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; ۱۴۰۳ تمام حقوق محفوظ است. | <a href="../index.html" style="color: var(--primary);">بازگشت به
+                        صفحه اصلی</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+
+</html>

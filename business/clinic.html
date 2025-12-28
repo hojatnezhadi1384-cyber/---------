@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI برای کلینیک | نوبت‌دهی هوشمند</title>
+    <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet">
+    <link rel="stylesheet" href="../styles.css">
+    <style>
+        .hero {
+            min-height: 60vh;
+        }
+
+        .use-case-card {
+            background: var(--bg-card);
+            padding: 2rem;
+            border-radius: 20px;
+            border: 1px solid var(--border);
+            margin-bottom: 2rem;
+            transition: var(--transition);
+        }
+
+        .use-case-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--primary);
+            box-shadow: 0 15px 50px rgba(99, 102, 241, 0.2);
+        }
+
+        .use-case-header {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .use-case-icon {
+            font-size: 3rem;
+        }
+
+        .use-case-title {
+            font-size: 1.75rem;
+            font-weight: 700;
+            color: var(--text-primary);
+        }
+
+        .use-case-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .use-case-list li {
+            padding: 0.75rem 0;
+            padding-right: 2rem;
+            position: relative;
+            color: var(--text-secondary);
+            line-height: 1.7;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .use-case-list li:last-child {
+            border-bottom: none;
+        }
+
+        .use-case-list li::before {
+            content: '→';
+            position: absolute;
+            right: 0;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 1.2rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <a href="../index.html" class="logo">
+                    <span class="logo-icon">🤖</span>
+                    <span class="logo-text">بازگشت به صفحه اصلی</span>
+                </a>
+                <div class="nav-links">
+                    <a href="#problems" class="nav-link">مشکلات</a>
+                    <a href="#solutions" class="nav-link">راه‌حل‌ها</a>
+                    <a href="../index.html#contact" class="nav-link nav-link-cta">مشاوره رایگان</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge-dot"></span>
+                    <span>راه‌حل هوش مصنوعی برای کلینیک و مطب</span>
+                </div>
+
+                <h1 class="hero-title">
+                    🩺 AI برای کلینیک:
+                    <span class="gradient-text">نوبت‌دهی هوشمند</span> و <span class="gradient-text">مدیریت بیمار</span>
+                </h1>
+
+                <p class="hero-subtitle">
+                    اتوماسیون نوبت‌دهی، یادآوری و مدیریت پرونده‌های بیماران
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="problems" class="py-24">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">چالش‌های کلینیک و مطب</span>
+                <h2 class="section-title">مشکلات رایج این صنعت</h2>
+            </div>
+
+            <div class="problems-grid">
+                <div class="problem-card">
+                    <div class="problem-icon">📞</div>
+                    <h3 class="problem-title">تماس‌های مداوم برای نوبت</h3>
+                    <p class="problem-desc">تلفن همیشه زنگ می‌زنه، منشی وقت نداره</p>
+                </div>
+
+                <div class="problem-card">
+                    <div class="problem-icon">❌</div>
+                    <h3 class="problem-title">کنسلی‌های ناگهانی</h3>
+                    <p class="problem-desc">بیماران بدون اطلاع نمی‌آن، وقت پزشک هدر می‌ره</p>
+                </div>
+
+                <div class="problem-card">
+                    <div class="problem-icon">📋</div>
+                    <h3 class="problem-title">مدیریت پرونده‌ها</h3>
+                    <p class="problem-desc">پیدا کردن سابقه قبلی بیمار و نسخه‌ها دشواره</p>
+                </div>
+
+                <div class="problem-card">
+                    <div class="problem-icon">⏰</div>
+                    <h3 class="problem-title">زمان‌بندی ضعیف</h3>
+                    <p class="problem-desc">تداخل قرار ملاقات‌ها یا وقت‌های خالی زیاد</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="solutions" class="py-24 bg-gray-900">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">راه‌حل‌های AI</span>
+                <h2 class="section-title">هوش مصنوعی چطور کمک می‌کنه؟</h2>
+            </div>
+
+            <div>
+                <div class="use-case-card">
+                    <div class="use-case-header">
+                        <div class="use-case-icon">📅</div>
+                        <h3 class="use-case-title">نوبت‌دهی خودکار</h3>
+                    </div>
+                    <p class="capability-desc" style="margin-bottom: 1.5rem;">
+                        سیستم هوشمند رزرو نوبت بدون نیاز به تماس تلفنی
+                    </p>
+                    <ul class="use-case-list">
+                        <li>رزرو نوبت آنلاین ۲۴ ساعته</li>
+                        <li>نمایش زمان‌های خالی به صورت زنده</li>
+                        <li>کنسل و جابه‌جایی آسان نوبت</li>
+                        <li>ثبت علت مراجعه</li>
+                        <li>کاهش ۸۰٪ تماس‌های تلفنی</li>
+                    </ul>
+                </div>
+
+                <div class="use-case-card">
+                    <div class="use-case-header">
+                        <div class="use-case-icon">🔔</div>
+                        <h3 class="use-case-title">یادآوری هوشمند</h3>
+                    </div>
+                    <p class="capability-desc" style="margin-bottom: 1.5rem;">
+                        اطمینان از حضور بیماران و کاهش کنسلی
+                    </p>
+                    <ul class="use-case-list">
+                        <li>ارسال پیامک و واتساپ یادآوری</li>
+                        <li>یادآوری ۲۴ ساعت قبل از قرار</li>
+                        <li>پیگیری ویزیت‌های دوره‌ای</li>
+                        <li>یادآوری مصرف دارو به بیماران</li>
+                        <li>کاهش ۶۰٪ کنسلی نوبت</li>
+                    </ul>
+                </div>
+
+                <div class="use-case-card">
+                    <div class="use-case-header">
+                        <div class="use-case-icon">🤖</div>
+                        <h3 class="use-case-title">منشی مجازی</h3>
+                    </div>
+                    <p class="capability-desc" style="margin-bottom: 1.5rem;">
+                        پاسخگویی خودکار به سوالات رایج بیماران
+                    </p>
+                    <ul class="use-case-list">
+                        <li>پاسخ به سوالات درباره خدمات و هزینه‌ها</li>
+                        <li>راهنمایی اولیه علائم و مشکلات</li>
+                        <li>ارائه آدرس و ساعات کاری</li>
+                        <li>ثبت شکایات و پیشنهادات</li>
+                        <li>کاهش ۵۰٪ بار کاری منشی</li>
+                    </ul>
+                </div>
+
+                <div class="use-case-card">
+                    <div class="use-case-header">
+                        <div class="use-case-icon">📊</div>
+                        <h3 class="use-case-title">مدیریت پرونده الکترونیک</h3>
+                    </div>
+                    <p class="capability-desc" style="margin-bottom: 1.5rem;">
+                        دسترسی سریع به تاریخچه و اطلاعات بیمار
+                    </p>
+                    <ul class="use-case-list">
+                        <li>ثبت خودکار اطلاعات ویزیت</li>
+                        <li>جستجوی سریع در پرونده‌ها</li>
+                        <li>پیشنهاد تشخیص براساس علائم</li>
+                        <li>هشدار تداخل دارویی</li>
+                        <li>افزایش ۴۵٪ سرعت کار پزشک</li>
+                    </ul>
+                </div>
+
+                <div class="use-case-card">
+                    <div class="use-case-header">
+                        <div class="use-case-icon">📈</div>
+                        <h3 class="use-case-title">تحلیل و گزارش‌گیری</h3>
+                    </div>
+                    <p class="capability-desc" style="margin-bottom: 1.5rem;">
+                        بینش از عملکرد کلینیک و درآمدها
+                    </p>
+                    <ul class="use-case-list">
+                        <li>گزارش تعداد ویزیت‌های روزانه</li>
+                        <li>تحلیل نوع بیماری‌های رایج</li>
+                        <li>پیش‌بینی اوج ترافیک</li>
+                        <li>گزارش مالی خودکار</li>
+                        <li>بهینه‌سازی زمان‌بندی پزشک</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 4rem;">
+                <a href="../index.html#contact" class="btn btn-primary"
+                    style="font-size: 1.2rem; padding: 1.25rem 3rem;">
+                    <span>مشاوره رایگان بگیرید</span>
+                    <svg class="btn-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M7 10L13 10M13 10L10 7M13 10L10 13" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; ۱۴۰۳ تمام حقوق محفوظ است. | <a href="../index.html" style="color: var(--primary);">بازگشت به
+                        صفحه اصلی</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+
+</html>

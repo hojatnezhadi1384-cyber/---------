@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI برای املاک | مدیریت هوشمند ملک</title>
+    <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet">
+    <link rel="stylesheet" href="../styles.css">
+    <style>
+        .hero {
+            min-height: 60vh;
+        }
+
+        .use-case-card {
+            background: var(--bg-card);
+            padding: 2rem;
+            border-radius: 20px;
+            border: 1px solid var(--border);
+            margin-bottom: 2rem;
+            transition: var(--transition);
+        }
+
+        .use-case-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--primary);
+            box-shadow: 0 15px 50px rgba(99, 102, 241, 0.2);
+        }
+
+        .use-case-header {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .use-case-icon {
+            font-size: 3rem;
+        }
+
+        .use-case-title {
+            font-size: 1.75rem;
+            font-weight: 700;
+            color: var(--text-primary);
+        }
+
+        .use-case-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .use-case-list li {
+            padding: 0.75rem 0;
+            padding-right: 2rem;
+            position: relative;
+            color: var(--text-secondary);
+            line-height: 1.7;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .use-case-list li:last-child {
+            border-bottom: none;
+        }
+
+        .use-case-list li::before {
+            content: '→';
+            position: absolute;
+            right: 0;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 1.2rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <a href="../index.html" class="logo">
+                    <span class="logo-icon">🤖</span>
+                    <span class="logo-text">بازگشت به صفحه اصلی</span>
+                </a>
+                <div class="nav-links">
+                    <a href="#problems" class="nav-link">مشکلات</a>
+                    <a href="#solutions" class="nav-link">راه‌حل‌ها</a>
+                    <a href="../index.html#contact" class="nav-link nav-link-cta">مشاوره رایگان</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge-dot"></span>
+                    <span>راه‌حل هوش مصنوعی برای املاک</span>
+                </div>
+
+                <h1 class="hero-title">
+                    🏢 AI برای املاک:
+                    <span class="gradient-text">مشاوره هوشمند</span> و <span class="gradient-text">فروش سریع‌تر</span>
+                </h1>
+
+                <p class="hero-subtitle">
+                    مدیریت لیدها، جستجوی پیشرفته و مشاوره ۲۴ ساعته با هوش مصنوعی
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="problems" class="py-24">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">چالش‌های بنگاه املاک</span>
+                <h2 class="section-title">مشکلات رایج این صنعت</h2>
+            </div>
+
+            <div class="problems-grid">
+                <div class="problem-card">
+                    <div class="problem-icon">📞</div>
+                    <h3 class="problem-title">پاسخ‌گویی به تماس‌ها</h3>
+                    <p class="problem-desc">تماس‌های زیاد، همه می‌پرسن "چند متره؟ چنده؟" و وقت زیادی می‌بره</p>
+                </div>
+
+                <div class="problem-card">
+                    <div class="problem-icon">🔍</div>
+                    <h3 class="problem-title">جستجوی دستی ملک</h3>
+                    <p class="problem-desc">پیدا کردن ملک مناسب از بین صدها فایل زمان‌بر و دشواره</p>
+                </div>
+
+                <div class="problem-card">
+                    <div class="problem-icon">📋</div>
+                    <h3 class="problem-title">پیگیری لیدها</h3>
+                    <p class="problem-desc">مشتری‌های احتمالی فراموش می‌شن، پیگیری منظم نمی‌شه</p>
+                </div>
+
+                <div class="problem-card">
+                    <div class="problem-icon">⏰</div>
+                    <h3 class="problem-title">محدودیت زمانی</h3>
+                    <p class="problem-desc">بعد ساعت کاری کسی نیست، مشتری‌ها منتظر می‌مونن</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="solutions" class="py-24 bg-gray-900">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">راه‌حل‌های AI</span>
+                <h2 class="section-title">هوش مصنوعی چطور کمک می‌کنه؟</h2>
+            </div>
+
+            <div>
+                <div class="use-case-card">
+                    <div class="use-case-header">
+                        <div class="use-case-icon">🤖</div>
+                        <h3 class="use-case-title">چت‌بات مشاور املاک</h3>
+                    </div>
+                    <p class="capability-desc" style="margin-bottom: 1.5rem;">
+                        یک مشاور املاک هوشمند که ۲۴ ساعته به سوالات پاسخ می‌ده
+                    </p>
+                    <ul class="use-case-list">
+                        <li>پاسخ به سوالات رایج (قیمت، متراژ، موقعیت)</li>
+                        <li>نمایش تصاویر و مشخصات ملک</li>
+                        <li>هماهنگی بازدید خودکار</li>
+                        <li>ثبت اطلاعات مشتری برای پیگیری</li>
+                        <li>کاهش ۵۰٪ تماس‌های تکراری</li>
+                    </ul>
+                </div>
+
+                <div class="use-case-card">
+                    <div class="use-case-header">
+                        <div class="use-case-icon">🔍</div>
+                        <h3 class="use-case-title">جستجوی هوشمند ملک</h3>
+                    </div>
+                    <p class="capability-desc" style="margin-bottom: 1.5rem;">
+                        پیدا کردن دقیقاً همون ملکی که مشتری می‌خواد
+                    </p>
+                    <ul class="use-case-list">
+                        <li>جستجوی طبیعی ("یه آپارتمان ۱۰۰ متری تو شمال شهر")</li>
+                        <li>فیلتر هوشمند براساس بودجه و ترجیحات</li>
+                        <li>مقایسه املاک مشابه</li>
+                        <li>پیشنهاد املاک جایگزین</li>
+                        <li>افزایش ۴۰٪ سرعت پیدا کردن ملک</li>
+                    </ul>
+                </div>
+
+                <div class="use-case-card">
+                    <div class="use-case-header">
+                        <div class="use-case-icon">📊</div>
+                        <h3 class="use-case-title">مدیریت هوشمند لید</h3>
+                    </div>
+                    <p class="capability-desc" style="margin-bottom: 1.5rem;">
+                        هیچ مشتری احتمالی از دست نره
+                    </p>
+                    <ul class="use-case-list">
+                        <li>ثبت خودکار اطلاعات مشتری</li>
+                        <li>اولویت‌بندی لیدها براساس احتمال خرید</li>
+                        <li>یادآوری پیگیری به موقع</li>
+                        <li>ارسال خودکار املاک جدید به مشتریان</li>
+                        <li>افزایش ۳۵٪ نرخ تبدیل لید به مشتری</li>
+                    </ul>
+                </div>
+
+                <div class="use-case-card">
+                    <div class="use-case-header">
+                        <div class="use-case-icon">💰</div>
+                        <h3 class="use-case-title">پیش‌بینی قیمت</h3>
+                    </div>
+                    <p class="capability-desc" style="margin-bottom: 1.5rem;">
+                        قیمت‌گذاری دقیق براساس داده‌های بازار
+                    </p>
+                    <ul class="use-case-list">
+                        <li>تخمین قیمت واقعی ملک</li>
+                        <li>تحلیل روند بازار منطقه</li>
+                        <li>مقایسه با املاک مشابه فروخته شده</li>
+                        <li>پیشنهاد بهترین زمان فروش</li>
+                        <li>کاهش ۲۵٪ زمان فروش ملک</li>
+                    </ul>
+                </div>
+
+                <div class="use-case-card">
+                    <div class="use-case-header">
+                        <div class="use-case-icon">✍️</div>
+                        <h3 class="use-case-title">تولید خودکار آگهی</h3>
+                    </div>
+                    <p class="capability-desc" style="margin-bottom: 1.5rem;">
+                        آگهی‌های جذاب و حرفه‌ای در چند ثانیه
+                    </p>
+                    <ul class="use-case-list">
+                        <li>نوشتن توضیحات جذاب ملک</li>
+                        <li>ایجاد عنوان‌های خلاقانه</li>
+                        <li>بهینه‌سازی برای SEO</li>
+                        <li>تولید پست برای شبکه‌های اجتماعی</li>
+                        <li>صرفه‌جویی ۷۰٪ وقت ثبت آگهی</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 4rem;">
+                <a href="../index.html#contact" class="btn btn-primary"
+                    style="font-size: 1.2rem; padding: 1.25rem 3rem;">
+                    <span>مشاوره رایگان بگیرید</span>
+                    <svg class="btn-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M7 10L13 10M13 10L10 7M13 10L10 13" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; ۱۴۰۳ تمام حقوق محفوظ است. | <a href="../index.html" style="color: var(--primary);">بازگشت به
+                        صفحه اصلی</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+
+</html>
